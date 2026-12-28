@@ -1,0 +1,26 @@
+@media(max-width:1000px){.navbar {padding:14px 20px;gap:10px}.nav-links a{padding:8px 10px}.grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:28px}.admin-layout{grid-template-columns:210px 1fr}.admin-main{padding:22px}}
+@media(max-width:760px){.navbar{flex-wrap:wrap}.menu-toggle{display:inline-flex}.nav-links{display:none;order:3;flex:1 0 100%;flex-wrap:wrap}.nav-links.open{display:flex}.nav-end{margin-left:auto}.site-main{padding:24px 16px 40px}.hero{grid-template-columns:1fr;padding:25px}.hero-art{grid-template-rows:none;grid-template-columns:repeat(3,1fr);gap:7px}.hero-art a{flex-direction:column;align-items:flex-start;padding:10px}.hero-art small{display:none}.grid.two,.grid.three,.grid.four,.split,.form-grid,.form-grid.three,.profile-layout{grid-template-columns:1fr}.filters,.filters.three{grid-template-columns:1fr 1fr}.filters .field:first-child{grid-column:1/-1}.filters.lookup{grid-template-columns:1fr}.tabs a{padding:8px 10px;font-size:.86rem}.steps{grid-template-columns:repeat(2,1fr)}.footer-content{grid-template-columns:1fr;padding:0 16px}.footer-right{text-align:left}.footer-links{justify-content:flex-start}.admin-layout{display:block}.sidebar{position:static;height:auto;padding:14px}.sidebar p{margin:4px 0 10px}.sidebar nav{display:flex;flex-wrap:wrap;gap:4px}.sidebar nav a{padding:7px 9px}.sidebar-bottom{display:flex;margin-top:12px}.admin-main{padding:18px 14px}.profile-avatar{width:110px}.card{padding:18px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+/* Mobile menu spans the entire header when expanded. */
+@media(max-width:760px){
+  .navbar > nav {order:3;flex:0 0 100%}
+  .navbar > nav:has(.nav-links:not(.open)) {display:none}
+  .nav-links.open {display:flex;width:100%}
+}
+
+/* Role-aware home navigation: keep extra account controls usable on smaller screens. */
+.staff-hero {background:var(--primary)}
+@media(max-width:1000px) {
+  .navbar {flex-wrap:wrap}
+  .navbar > nav {order:3;flex:0 0 100%}
+  .navbar > nav:has(.nav-links:not(.open)) {display:none}
+  .nav-links {display:none}
+  .nav-links.open {display:flex;flex-wrap:wrap;width:100%}
+  .menu-toggle {display:inline-flex}
+  .nav-end {margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+}
+@media(max-width:420px) {
+  .navbar {justify-content:space-between}
+  .nav-end {margin-left:0;flex:1 0 100%;justify-content:flex-start}
+  .nav-end .btn {padding:7px 10px;font-size:.84rem;min-height:36px}
+}

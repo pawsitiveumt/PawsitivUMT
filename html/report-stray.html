@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1D5C54">
+    <title>Report Stray | PawsitiveUMT</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <script src="../javascript/data.js" defer></script>
+    <script src="../javascript/common.js" defer></script>
+    <script src="../javascript/auth.js" defer></script>
+    <script src="../javascript/report.js" defer></script>
+    <script src="../javascript/start.js" defer></script>
+    <link rel="stylesheet" href="../css/animal-theme.css">
+  </head>
+  <body data-page="report/new" data-auth="member" class="auth-pending">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header id="header" class="site-header">
+      <div class="navbar">
+        <a class="brand" href="home-user.html" data-home-link="">
+          <span class="brand-mark club-logo" aria-hidden="true"><img src="../images/club-logo.webp" alt="" width="765" height="820"></span>
+          <span>Pawsitive<em>UMT</em>
+          </span>
+        </a>
+        <nav aria-label="Main navigation">
+          <ul class="nav-links" id="nav-links">
+            <li>
+              <a href="home-user.html" class="" data-home-link="">Home</a>
+            </li>
+            <li>
+              <a href="about.html" class="">About Us</a>
+            </li>
+            <li>
+              <a href="report-stray.html" class="active" aria-current="page" data-report-link="">Report Stray</a>
+            </li>
+            <li>
+              <a href="adoption.html" class="" data-adoption-link="">Adoption</a>
+            </li>
+            <li>
+              <a href="donate.html" class="">Donate</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="nav-end">
+          <a class="btn secondary" href="profile.html">My Account</a>
+          <button type="button" class="btn secondary small" data-action="logout" data-id="">Logout</button>
+          <button class="btn secondary menu-toggle" type="button" data-action="menu" aria-controls="nav-links" aria-expanded="false">☰ Menu</button>
+        </div>
+      </div>
+    </header>
+    <main id="main" class="site-main" tabindex="-1">
+      <div class="page-heading">
+        <h1>Report Stray</h1>
+        <p class="muted">Let the club know about stray animals on campus.</p>
+      </div>
+      <nav class="tabs" aria-label="Section navigation">
+        <a href="report-stray.html" class="active" aria-current="page">Report Animal</a>
+        <a href="report-status.html" class="">Report Status</a>
+      </nav>
+      <div class="section-title">
+        <h2>Report Animal</h2>
+      </div>
+      <form class="card" data-form="report">
+        <div class="form-grid three">
+          <div class="field">
+            <label for="type">Animal type</label>
+            <select id="type" name="type" required>
+              <option value="" selected>Select animal type</option>
+              <option value="Cat">Cat</option>
+              <option value="Dog">Dog</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="urgency">Urgency</label>
+            <select id="urgency" name="urgency" required>
+              <option value="" selected>Select urgency</option>
+              <option value="Normal">Normal</option>
+              <option value="Medium">Medium</option>
+              <option value="High">High</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" placeholder="" value="" required>
+          </div>
+        </div>
+        <div class="grid two" style="margin-top:20px">
+          <div class="stack">
+            <div class="field">
+              <label for="description">Description</label>
+              <textarea id="description" name="description" placeholder="Describe the animal and its condition" required></textarea>
+            </div>
+            <div class="field">
+              <label for="photo">Photo upload</label>
+              <input id="photo" name="photo" type="file" accept="image/jpeg,image/png">
+              <small>JPG or PNG, up to 3 MB. Small photos (under 300 KB) are recommended for local storage.</small>
+            </div>
+          </div>
+          <div class="stack">
+            <div class="field">
+              <label for="location">Location</label>
+              <input id="location" name="location" type="text" placeholder="Enter campus location" value="" required>
+            </div>
+            <div class="map-placeholder">
+              <strong>Campus landmark</strong>
+              <small>Choose a suggested location or enter your own. This is not a live map.</small>
+              <div class="actions" style="margin-top:0">
+                <button type="button" class="btn secondary small" data-action="landmark" data-id="Library">Library</button>
+                <button type="button" class="btn secondary small" data-action="landmark" data-id="Student centre">Student centre</button>
+                <button type="button" class="btn secondary small" data-action="landmark" data-id="Cafeteria">Cafeteria</button>
+                <button type="button" class="btn secondary small" data-action="landmark" data-id="Residential college">Residential college</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn">Submit report</button>
+        </div>
+      </form>
+    </main>
+    <footer id="footer" class="site-footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="club-logo footer-logo" aria-hidden="true"><img src="../images/club-logo.webp" alt="" width="765" height="820" loading="lazy"></span>
+          <div>
+            <strong>PawsitiveUMT | UMT campus animal welfare</strong>
+            <p class="footer-location">Universiti Malaysia Terengganu</p>
+            <div class="footer-socials" aria-label="Club social media">
+              <a href="https://www.instagram.com/official_umtcac/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @official_umtcac (opens in a new tab)">Instagram</a>
+              <a href="https://www.tiktok.com/@official_umtcac" target="_blank" rel="noopener noreferrer" aria-label="TikTok: @official_umtcac (opens in a new tab)">TikTok</a>
+              <a href="https://www.facebook.com/search/pages/?q=Cac%20Umt" target="_blank" rel="noopener noreferrer" aria-label="Facebook: Cac Umt (opens in a new tab)">Facebook</a>
+              <a href="https://www.threads.com/@official_umtcac" target="_blank" rel="noopener noreferrer" aria-label="Threads: @official_umtcac (opens in a new tab)">Threads</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-right">
+          <div class="footer-links">
+            <a href="home-user.html" data-home-link="">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="report-stray.html" data-report-link="">Report Stray</a>
+            <a href="adoption.html" data-adoption-link="">Adoption</a>
+            <a href="donate.html">Donate</a>
+          </div>
+          <p>© 2026 PawsitiveUMT. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+    <noscript>Enable JavaScript to use PawsitiveUMT.</noscript>
+  </body>
+</html>

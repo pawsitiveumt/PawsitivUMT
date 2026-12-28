@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1D5C54">
+    <title>Staff Home | PawsitiveUMT</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <script src="../javascript/data.js" defer></script>
+    <script src="../javascript/common.js" defer></script>
+    <script src="../javascript/auth.js" defer></script>
+    <script src="../javascript/home.js" defer></script>
+    <script src="../javascript/adoption.js" defer></script>
+    <script src="../javascript/donation.js" defer></script>
+    <script src="../javascript/start.js" defer></script>
+    <link rel="stylesheet" href="../css/animal-theme.css">
+  </head>
+  <body data-page="home/staff" data-auth="staff" class="auth-pending">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header id="header" class="site-header">
+      <div class="navbar">
+        <a class="brand" href="home-staff.html" data-home-link="">
+          <span class="brand-mark club-logo" aria-hidden="true"><img src="../images/club-logo.webp" alt="" width="765" height="820"></span>
+          <span>Pawsitive<em>UMT</em>
+          </span>
+        </a>
+        <nav aria-label="Main navigation">
+          <ul class="nav-links" id="nav-links">
+            <li>
+              <a href="home-staff.html" class="active" aria-current="page" data-home-link="">Home</a>
+            </li>
+            <li>
+              <a href="about.html" class="">About Us</a>
+            </li>
+            <li>
+              <a href="manage-animal-reports.html" class="" data-report-link="">Report Stray</a>
+            </li>
+            <li>
+              <a href="manage-adoption-applications.html" class="" data-adoption-link="">Adoption</a>
+            </li>
+            <li>
+              <a href="donate.html" class="">Donate</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="nav-end">
+          <a class="btn secondary" href="admin-dashboard.html">Admin Dashboard</a>
+          <button type="button" class="btn secondary small" data-action="logout" data-id="">Logout</button>
+          <button class="btn secondary menu-toggle" type="button" data-action="menu" aria-controls="nav-links" aria-expanded="false">☰ Menu</button>
+        </div>
+      </div>
+    </header>
+    <main id="main" class="site-main" tabindex="-1">
+      <section class="hero staff-hero">
+        <div>
+          <span class="eyebrow">Club staff • Administration</span>
+          <h1 id="welcome-name">Welcome.</h1>
+          <p>Manage campus animal welfare activities, review submissions and keep the club records up to date.</p>
+          <div class="actions">
+            <a class="btn light" href="admin-dashboard.html">Open Admin Dashboard</a>
+            <a class="btn ghost" href="donate.html">Donate</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <a href="manage-animal-reports.html">
+            <span class="tile-number">🐾</span>
+            <span>
+              <strong>Manage reports</strong>
+              <small>Verify incoming stray reports</small>
+            </span>
+          </a>
+          <a href="manage-animal-profiles.html">
+            <span class="tile-number">♥</span>
+            <span>
+              <strong>Manage animal profiles</strong>
+              <small>Maintain adoption availability</small>
+            </span>
+          </a>
+          <a href="generate-report.html">
+            <span class="tile-number">E</span>
+            <span>
+              <strong>Generate reports</strong>
+              <small>Export welfare records</small>
+            </span>
+          </a>
+        </div>
+      </section>
+      <div class="section-title">
+        <h2>Activity overview</h2>
+      </div>
+      <div class="grid three">
+        <article class="card metric">
+          <span>Animal reports</span>
+          <strong id="staff-report-count">0</strong>
+          <p class="muted">Awaiting verification</p>
+          <div class="actions">
+            <a class="btn secondary" href="manage-animal-reports.html">Review records</a>
+          </div>
+        </article>
+        <article class="card metric">
+          <span>Adoption applications</span>
+          <strong id="staff-adoption-count">0</strong>
+          <p class="muted">Awaiting review</p>
+          <div class="actions">
+            <a class="btn secondary" href="manage-adoption-applications.html">Review records</a>
+          </div>
+        </article>
+        <article class="card metric">
+          <span>Donation records</span>
+          <strong id="staff-donation-count">0</strong>
+          <p class="muted">Awaiting review</p>
+          <div class="actions">
+            <a class="btn secondary" href="manage-fundraising.html">Review records</a>
+          </div>
+        </article>
+      </div>
+      <div class="section-title">
+        <h2>Management tools</h2>
+      </div>
+      <div class="grid three">
+        <article class="card">
+          <h3>Animal profiles</h3>
+          <p>Update animal information, health and adoption status.</p>
+          <div class="actions">
+            <a class="btn secondary" href="manage-animal-profiles.html">Manage animals</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Fundraising campaigns</h3>
+          <p>Update campaigns and view confirmed donations.</p>
+          <div class="actions">
+            <a class="btn secondary" href="manage-fundraising.html">Manage campaigns</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>System reports</h3>
+          <p>Download records for monitoring and administrative review.</p>
+          <div class="actions">
+            <a class="btn secondary" href="generate-report.html">Generate report</a>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer id="footer" class="site-footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="club-logo footer-logo" aria-hidden="true"><img src="../images/club-logo.webp" alt="" width="765" height="820" loading="lazy"></span>
+          <div>
+            <strong>PawsitiveUMT | UMT campus animal welfare</strong>
+            <p class="footer-location">Universiti Malaysia Terengganu</p>
+            <div class="footer-socials" aria-label="Club social media">
+              <a href="https://www.instagram.com/official_umtcac/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @official_umtcac (opens in a new tab)">Instagram</a>
+              <a href="https://www.tiktok.com/@official_umtcac" target="_blank" rel="noopener noreferrer" aria-label="TikTok: @official_umtcac (opens in a new tab)">TikTok</a>
+              <a href="https://www.facebook.com/search/pages/?q=Cac%20Umt" target="_blank" rel="noopener noreferrer" aria-label="Facebook: Cac Umt (opens in a new tab)">Facebook</a>
+              <a href="https://www.threads.com/@official_umtcac" target="_blank" rel="noopener noreferrer" aria-label="Threads: @official_umtcac (opens in a new tab)">Threads</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-right">
+          <div class="footer-links">
+            <a href="home-staff.html" data-home-link="">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="manage-animal-reports.html" data-report-link="">Report Stray</a>
+            <a href="manage-adoption-applications.html" data-adoption-link="">Adoption</a>
+            <a href="donate.html">Donate</a>
+          </div>
+          <p>© 2026 PawsitiveUMT. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+    <noscript>Enable JavaScript to use PawsitiveUMT.</noscript>
+  </body>
+</html>

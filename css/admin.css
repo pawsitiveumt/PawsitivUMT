@@ -1,0 +1,21 @@
+.admin-mode .site-header,.admin-mode .site-footer {display:none}
+.admin-mode .site-main {max-width:none;padding:0}
+.admin-layout {display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh}
+.sidebar {position:sticky;top:0;height:100vh;display:flex;flex-direction:column;background:var(--primary);color:var(--cream);padding:24px 16px}
+.sidebar .brand {color:white}
+.sidebar .brand em {color:#FFDBD0}
+.sidebar .brand-mark {background:var(--accent)}
+.sidebar p {color:#E3EFEB;font-size:.85rem;margin:8px 0 23px}
+.sidebar nav {display:grid;gap:7px}
+.sidebar nav a {color:var(--cream);padding:11px 12px;border-radius:8px;font-size:.9rem;font-weight:600}
+.sidebar nav a.active,.sidebar nav a:hover {background:var(--accent);color:var(--ink);text-decoration:none}
+.sidebar-bottom {margin-top:auto;display:grid;gap:8px}
+.admin-main {padding:32px;min-width:0;max-width:1600px}
+.metric strong {display:block;font-size:2rem;color:var(--deep);line-height:1.2;margin-top:10px}
+.metric span {font-size:.9rem;color:var(--muted)}
+.admin-section {margin-top:22px}
+.chart {display:flex;gap:12px;align-items:flex-end;height:190px;padding:15px 0 0}
+.chart-col {flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:6px;font-size:.8rem;color:var(--muted)}
+
+.metric {background:var(--soft);border-color:#B5D8D5;border-left:4px solid var(--accent)}
+.chart-bar {background:var(--accent)}

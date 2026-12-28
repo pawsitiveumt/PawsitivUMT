@@ -1,0 +1,127 @@
+/* Friendly campus animal-welfare details, using the shared palette in base.css.
+   No generated animal images. Uploaded photos are displayed when provided. */
+.site-main,.navbar,.footer-content{max-width:1440px}
+.brand-mark,.sidebar .brand-mark{border-radius:50%;background:var(--cream);color:var(--primary);font-size:22px;width:42px;height:42px}
+.brand:hover{text-decoration:none}
+.nav-end .btn:not(.secondary){border-color:#B6DEDA}
+.nav-end .btn:not(.secondary):hover{background:var(--deep)}
+.nav-links a:hover,.nav-links a.active{background:var(--accent);color:var(--ink)}
+.hero{background:var(--primary);border-radius:24px;isolation:isolate;border-bottom:5px solid var(--accent)}
+.hero:after{content:"🐾";font-size:165px;position:absolute;right:29%;bottom:-35px;transform:rotate(-18deg);opacity:.085;z-index:-1;pointer-events:none}
+.hero-art a{border-radius:13px;border-color:#FFFFFF38}
+.hero-art a:hover{text-decoration:none}
+.hero-art .tile-number{border-radius:50%;background:var(--accent);color:var(--ink);font-size:21px}
+.hero .eyebrow{letter-spacing:1.25px}
+.hero h1{font-weight:700;line-height:1.18;letter-spacing:-.7px}
+.card{border-radius:var(--radius);border-color:var(--line)}
+.card.tinted,.donation-info{background:var(--soft);border-color:var(--accent)}
+.animal-mark{font-size:46px;background:var(--soft);border-radius:16px;color:var(--primary);overflow:hidden}
+.animal-mark.dog{background:#FCE4D9;color:var(--orange)}
+.animal-mark.other{background:#DCEFED;color:var(--primary)}
+.animal-mark img{width:100%;height:100%;object-fit:cover;display:block}
+.campaign-top{font-size:56px;background:#FCE4D9;color:var(--primary);border-radius:13px}
+.campaign-card:nth-child(2) .campaign-top{background:var(--soft);color:var(--primary)}
+.campaign-card:nth-child(3) .campaign-top{background:#E1EEEA;color:var(--primary)}
+.donation-symbol{background:var(--soft);color:var(--primary);border-radius:50%;width:78px;height:78px;display:grid;place-items:center;font-size:40px}
+.btn{border-radius:10px;font-weight:700}
+.btn:disabled{cursor:not-allowed;opacity:.55}
+/* Main calls to action use terracotta; regular administrative and form controls stay teal. */
+.campaign-card .btn:not(.danger),#home-campaign .btn,
+form[data-form="register"] button.btn:not(.secondary),
+form[data-form="report"] button.btn:not(.secondary),
+form[data-form="adoption"] button.btn:not(.secondary),
+form[data-form="donation"] button.btn:not(.secondary),
+dialog a.btn[href*="adoption-application"]{
+  background:var(--cta);border-color:var(--cta);color:var(--ink)
+}
+.campaign-card .btn:not(.danger):hover,#home-campaign .btn:hover,
+form[data-form="register"] button.btn:not(.secondary):hover,
+form[data-form="report"] button.btn:not(.secondary):hover,
+form[data-form="adoption"] button.btn:not(.secondary):hover,
+form[data-form="donation"] button.btn:not(.secondary):hover,
+dialog a.btn[href*="adoption-application"]:hover{
+  background:var(--cta-hover);border-color:var(--cta-hover);color:var(--ink)
+}
+.auth-card{border-top:4px solid var(--accent)}
+.page-heading h1{color:var(--primary)}
+.tabs a.active{background:var(--primary);color:var(--cream)}
+.metric{border-color:#B5D8D5;border-left:4px solid var(--accent)}
+.btn.account-name{max-width:200px;overflow:hidden;text-overflow:ellipsis;display:inline-block;white-space:nowrap}
+.btn.menu-toggle{display:none}
+@media(max-width:1150px){.navbar{flex-wrap:wrap}.navbar>nav{order:3;flex:0 0 100%}.navbar>nav:has(.nav-links:not(.open)){display:none}.nav-links{display:none}.nav-links.open{display:flex;flex-wrap:wrap}.btn.menu-toggle{display:inline-flex}.nav-end{flex-wrap:wrap;margin-left:auto}}
+@media(max-width:420px){.nav-end{margin-left:0;justify-content:flex-start}.btn.account-name{max-width:150px}}
+.report-photo{display:block;max-width:100%;max-height:380px;object-fit:contain;border-radius:12px;border:1px solid var(--line);margin-top:8px}
+/* Keep navigation and button links clean; normal inline links retain their underline. */
+a.btn,.brand,.nav-links a,.tabs a,.hero-art a,.sidebar nav a,.footer-links a{text-decoration:none}
+.footer-links a:hover{text-decoration:underline}
+
+/* Official club logo: display the original artwork, without redrawing it.
+   The circular viewport hides only the surrounding photo background.
+   Source image: 765 x 820; circle centred near (389, 405). */
+.club-logo,
+.brand-mark.club-logo,
+.sidebar .brand-mark.club-logo {
+  position:relative;
+  display:block;
+  flex:0 0 auto;
+  width:54px;
+  height:54px;
+  border-radius:50%;
+  overflow:hidden;
+  background:var(--cream);
+}
+.club-logo img {
+  position:absolute;
+  display:block;
+  width:108.05%;
+  height:auto;
+  max-width:none;
+  left:-4.94%;
+  top:-7.20%;
+}
+.sidebar .brand-mark.club-logo {width:44px;height:44px}
+.sidebar .brand {font-size:1.18rem;gap:8px}
+.footer-brand {display:flex;align-items:center;gap:14px;min-width:0}
+.club-logo.footer-logo {width:46px;height:46px}
+.club-intro {display:flex;align-items:center;gap:30px;margin:4px 0 24px}
+.club-logo.club-feature-logo {width:clamp(150px,20vw,224px);height:auto;aspect-ratio:1}
+@media(max-width:760px){
+  .brand-mark.club-logo {width:46px;height:46px}
+  .club-intro {flex-direction:column;align-items:flex-start;gap:18px}
+  .club-logo.club-feature-logo {align-self:center;width:180px}
+  .footer-brand {align-items:flex-start}
+}
+
+/* Club social media: retain the group's teal and cream branding. */
+.footer-location{margin:3px 0 8px;color:var(--cream)}
+.footer-socials{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.footer-socials a{
+  display:inline-flex;align-items:center;min-height:30px;
+  padding:4px 10px;border:1px solid #B7D9D5;border-radius:7px;
+  color:var(--cream);text-decoration:none;font-weight:600;line-height:1.4
+}
+.footer-socials a:hover,.footer-socials a:focus-visible{
+  background:var(--accent);color:var(--ink);border-color:var(--accent)
+}
+.social-list{list-style:none;padding:0;display:grid;gap:10px}
+.social-link{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:13px 16px;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;text-decoration:none;color:var(--primary)
+}
+.social-link:hover,.social-link:focus-visible{border-color:var(--accent);background:#F1FAF8;text-decoration:none}
+.social-detail{display:grid;min-width:0;gap:3px}
+.social-detail strong{color:var(--primary);font-weight:700}
+.social-detail>span{color:var(--muted);overflow-wrap:anywhere;font-size:.93rem}
+.social-open{font-size:.85rem;flex:none;font-weight:600;color:var(--accent-text)}
+@media(max-width:420px){
+  .footer-socials a{padding:4px 8px}
+  .social-link{padding:12px}
+}
+
+/* Member report history: text-only rows, with photos loaded in the detail dialog. */
+.report-list{margin-top:20px}
+.report-list td:nth-child(3){min-width:130px;max-width:260px;overflow-wrap:anywhere}
+#dialog .report-photo-section{border-top:1px solid var(--line);padding-top:14px}
+#dialog .report-photo-section .report-photo{max-height:320px;max-width:100%}
+#dialog .report-photo-section p{margin-top:8px}
