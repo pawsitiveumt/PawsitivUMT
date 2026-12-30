@@ -1,5 +1,5 @@
 /* Friendly campus animal-welfare details, using the shared palette in base.css.
-   No generated animal images. Uploaded photos are displayed when provided. */
+   The guest homepage uses one illustrative animal image; animal records show uploaded photos when provided. */
 .site-main,.navbar,.footer-content{max-width:1440px}
 .brand-mark,.sidebar .brand-mark{border-radius:50%;background:var(--cream);color:var(--primary);font-size:22px;width:42px;height:42px}
 .brand:hover{text-decoration:none}
@@ -125,3 +125,54 @@ a.btn,.brand,.nav-links a,.tabs a,.hero-art a,.sidebar nav a,.footer-links a{tex
 #dialog .report-photo-section{border-top:1px solid var(--line);padding-top:14px}
 #dialog .report-photo-section .report-photo{max-height:320px;max-width:100%}
 #dialog .report-photo-section p{margin-top:8px}
+
+/* A single welcoming animal image on the guest homepage.
+   The signed-in homepages retain their existing information and status cards. */
+.guest-hero {
+  grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);
+  align-items:center;
+}
+.guest-visual {
+  display:grid;
+  gap:10px;
+  min-width:0;
+}
+.guest-photo {
+  display:block;
+  width:100%;
+  height:clamp(190px,19vw,250px);
+  object-fit:cover;
+  object-position:center;
+  border-radius:15px;
+  border:1px solid #FFFFFF38;
+}
+.guest-visual .hero-art {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  grid-template-rows:none;
+  gap:8px;
+  padding:0;
+}
+.guest-visual .hero-art a {
+  min-width:0;
+  flex-direction:column;
+  align-items:center;
+  gap:5px;
+  justify-content:center;
+  text-align:center;
+  padding:9px 6px;
+  font-size:.86rem;
+}
+.guest-visual .hero-art .tile-number {
+  flex:0 0 auto;
+  width:28px;
+  height:28px;
+  font-size:17px;
+}
+.guest-visual .hero-art small {display:none}
+@media(max-width:760px) {
+  .guest-hero {grid-template-columns:minmax(0,1fr)}
+  .guest-photo {height:clamp(180px,44vw,245px)}
+}
+@media(max-width:360px) {
+  .guest-visual .hero-art a {font-size:.77rem;padding:8px 3px}
+}
