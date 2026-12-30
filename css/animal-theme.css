@@ -1,5 +1,5 @@
 /* Friendly campus animal-welfare details, using the shared palette in base.css.
-   The guest homepage uses one illustrative animal image; animal records show uploaded photos when provided. */
+   The guest homepage has a decorative cat made with CSS; animal records show uploaded photos when provided. */
 .site-main,.navbar,.footer-content{max-width:1440px}
 .brand-mark,.sidebar .brand-mark{border-radius:50%;background:var(--cream);color:var(--primary);font-size:22px;width:42px;height:42px}
 .brand:hover{text-decoration:none}
@@ -126,7 +126,7 @@ a.btn,.brand,.nav-links a,.tabs a,.hero-art a,.sidebar nav a,.footer-links a{tex
 #dialog .report-photo-section .report-photo{max-height:320px;max-width:100%}
 #dialog .report-photo-section p{margin-top:8px}
 
-/* A single welcoming animal image on the guest homepage.
+/* A single understated CSS cat on the guest homepage.
    The signed-in homepages retain their existing information and status cards. */
 .guest-hero {
   grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);
@@ -137,15 +137,156 @@ a.btn,.brand,.nav-links a,.tabs a,.hero-art a,.sidebar nav a,.footer-links a{tex
   gap:10px;
   min-width:0;
 }
-.guest-photo {
-  display:block;
+/* The illustration is built only with HTML and external CSS, not an image. */
+.cat-scene {
+  display:grid;
+  place-items:center;
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
   width:100%;
+  min-height:190px;
   height:clamp(190px,19vw,250px);
-  object-fit:cover;
-  object-position:center;
   border-radius:15px;
   border:1px solid #FFFFFF38;
+  background:var(--cream);
 }
+.cat-scene::before {
+  content:"";
+  position:absolute;
+  width:clamp(156px,65%,240px);
+  aspect-ratio:1;
+  border-radius:50%;
+  background:#E4E9CF;
+  z-index:-1;
+}
+.cat-scene::after {
+  content:"";
+  width:55%;
+  max-width:245px;
+  height:1px;
+  background:#B8CBBC;
+  position:absolute;
+  bottom:22px;
+  left:50%;
+  transform:translateX(-50%);
+  z-index:-1;
+}
+.sleeping-cat {
+  position:relative;
+  width:244px;
+  height:170px;
+  flex-shrink:0;
+}
+.sleeping-cat span {position:absolute;display:block}
+.cat-shadow {
+  width:222px;height:17px;left:12px;bottom:7px;
+  border-radius:50%;background:#C5D9C6;
+}
+.cat-tail {
+  width:74px;height:52px;left:164px;top:96px;
+  border:13px solid var(--primary);
+  border-left-color:transparent;
+  border-top-color:transparent;
+  border-radius:50%;
+  transform:rotate(-19deg);
+}
+.cat-body {
+  width:135px;height:91px;left:77px;top:62px;
+  border-radius:56% 61% 35% 40%;background:var(--primary);
+}
+.cat-back-mark {
+  width:58px;height:39px;left:130px;top:71px;
+  border-radius:50%;background:#4C9FA6;opacity:.42;
+  transform:rotate(14deg);
+}
+.cat-ear {
+  width:40px;height:53px;top:19px;background:var(--primary);
+  clip-path:polygon(5% 0,100% 77%,0 100%);
+}
+.cat-ear::before {
+  content:"";
+  position:absolute;
+  width:22px;height:30px;top:10px;left:6px;
+  background:#D68E7C;
+  clip-path:polygon(7% 0,100% 75%,0 100%);
+}
+.cat-ear-left {left:36px;transform:rotate(-8deg)}
+.cat-ear-right {left:105px;transform:scaleX(-1) rotate(-8deg)}
+.cat-head {
+  width:120px;height:91px;top:48px;left:30px;
+  border-radius:49% 49% 44% 46%;background:var(--primary);
+}
+.cat-eye {
+  width:21px;height:12px;top:83px;
+  border-bottom:3px solid var(--cream);
+  border-radius:0 0 55% 55%;
+}
+.cat-eye-left {left:51px;transform:rotate(7deg)}
+.cat-eye-right {left:103px;transform:rotate(-7deg)}
+.cat-nose {
+  left:85px;top:101px;width:11px;height:8px;
+  border-radius:55% 55% 65% 65%;background:var(--cta);
+}
+.cat-whiskers {
+  width:18px;height:2px;top:109px;background:#B1D0CA;
+}
+.cat-whiskers::before,.cat-whiskers::after {
+  content:"";position:absolute;left:0;top:0;width:18px;height:2px;
+  background:#B1D0CA;
+}
+.cat-whiskers::before {transform:translateY(-5px) rotate(13deg)}
+.cat-whiskers::after {transform:translateY(5px) rotate(-13deg)}
+.cat-whiskers-left {left:38px}
+.cat-whiskers-right {left:124px;transform:scaleX(-1)}
+.cat-paw {
+  height:18px;width:50px;top:138px;
+  border-radius:14px 14px 9px 9px; background:var(--primary);
+}
+.cat-paw-left {left:45px}
+.cat-paw-right {left:101px}
+.cat-paw::after {
+  content:"";position:absolute;width:2px;height:6px;
+  left:13px;bottom:1px;background:#4C9FA6;
+  box-shadow:6px 0 #4C9FA6;border-radius:3px;
+}
+/* Tiny paw accents, limited to the hero and a few public page headers. */
+:root {
+  --paw-shape:
+    radial-gradient(ellipse 27% 23% at 50% 73%,currentColor 95%,transparent 100%),
+    radial-gradient(ellipse 12% 18% at 14% 44%,currentColor 95%,transparent 100%),
+    radial-gradient(ellipse 12% 19% at 37% 22%,currentColor 95%,transparent 100%),
+    radial-gradient(ellipse 12% 19% at 63% 22%,currentColor 95%,transparent 100%),
+    radial-gradient(ellipse 12% 18% at 86% 44%,currentColor 95%,transparent 100%);
+}
+.paw-motif {
+  position:absolute;
+  display:block;width:30px;height:30px;
+  background:var(--paw-shape);
+  color:var(--primary);opacity:.2;
+}
+.paw-motif-one {left:13%;top:13%;transform:rotate(-23deg)}
+.paw-motif-two {right:12%;bottom:18%;transform:rotate(23deg);width:23px;height:23px}
+body[data-page="about/mission"] .page-heading h1::after,
+body[data-page="adoption/available"] .page-heading h1::after,
+body[data-page="home/guest"] .footer-location::after {
+  content:"";display:inline-block;width:20px;height:20px;
+  vertical-align:middle;margin-left:12px;
+  color:#4C9FA6;background:var(--paw-shape);opacity:.8;
+}
+body[data-page="home/guest"] .footer-location::after {width:14px;height:14px;color:var(--cream);opacity:.5}
+/* Decorative tiny cat face on empty animal results only. */
+#featured-animals .empty::before,#animal-list .empty::before {
+  content:"";display:block;
+  width:37px;height:30px;margin:0 auto 10px;
+  background:
+    radial-gradient(ellipse 12% 3% at 29% 58%,#FFFAE0 95%,transparent 100%),
+    radial-gradient(ellipse 12% 3% at 71% 58%,#FFFAE0 95%,transparent 100%),
+    radial-gradient(ellipse 6% 5% at 50% 72%,#E0725B 95%,transparent 100%),
+    var(--primary);
+  clip-path:polygon(0 0,28% 21%,72% 21%,100% 0,100% 59%,90% 82%,70% 100%,30% 100%,10% 82%,0 59%);
+}
+
 .guest-visual .hero-art {
   grid-template-columns:repeat(3,minmax(0,1fr));
   grid-template-rows:none;
@@ -171,8 +312,9 @@ a.btn,.brand,.nav-links a,.tabs a,.hero-art a,.sidebar nav a,.footer-links a{tex
 .guest-visual .hero-art small {display:none}
 @media(max-width:760px) {
   .guest-hero {grid-template-columns:minmax(0,1fr)}
-  .guest-photo {height:clamp(180px,44vw,245px)}
+  .cat-scene {height:clamp(180px,44vw,245px)}
 }
 @media(max-width:360px) {
   .guest-visual .hero-art a {font-size:.77rem;padding:8px 3px}
+  .sleeping-cat {transform:scale(.85)}
 }
