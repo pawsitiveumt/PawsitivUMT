@@ -7,7 +7,7 @@ function chartBars(){
   const counts=[],months=[],now=new Date();
   for(let i=5;i>=0;i--){const d=new Date(now.getFullYear(),now.getMonth()-i,1),m=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0");months.push(d.toLocaleDateString("en",{month:"short"}));counts.push(db.reports.filter(r=>r.date.startsWith(m)).length);}
   const max=Math.max(...counts,1);
-  return counts.map((n,i)=>'<div class="chart-col"><b>'+n+'</b><div class="chart-bar" style="height:'+Math.max(3,n/max*135)+'px"></div><span>'+months[i]+'</span></div>').join("");
+  return counts.map((n,i)=>'<div class="chart-col"><b>'+n+'</b><div class="chart-bar chart-height-'+Math.max(3,Math.round(n/max*135))+'"></div><span>'+months[i]+'</span></div>').join("");
 }
 initializers.push(()=>{
  if(!admin()||!page.startsWith("admin/"))return;

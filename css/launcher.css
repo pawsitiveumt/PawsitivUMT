@@ -31,3 +31,6 @@ iframe{display:block;width:100%;flex:1;min-height:0;border:0}
   .page-loader{transition:none}
   .loading-paw{animation:none;transform:rotate(var(--tilt))}
 }
+
+/* Empty frame is hidden until JavaScript selects a page. */
+iframe:not([src]){display:none}

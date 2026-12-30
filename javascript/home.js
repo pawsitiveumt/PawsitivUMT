@@ -21,6 +21,6 @@ initializers.push(()=>{
   }
   if($("#home-campaign")){
     const campaign=db.campaigns.find(c=>c.active);
-    setHTML("#home-campaign",campaign?'<p>'+e(campaign.name)+'</p><div style="margin-top:15px">'+progress(campaign)+'</div><div class="actions">'+btn("Donate","donate/how?campaign="+campaign.id)+'</div>':empty("No active campaigns."));
+    setHTML("#home-campaign",campaign?'<p>'+e(campaign.name)+'</p><div class="mt-15">'+progress(campaign)+'</div><div class="actions">'+btn("Donate","donate/how?campaign="+campaign.id)+'</div>':empty("No active campaigns."));
   }
 });

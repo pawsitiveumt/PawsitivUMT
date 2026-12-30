@@ -4,7 +4,7 @@ function animalCard(a) {return '<article class="card animal-card"><div class="ca
 function applicationResult(id) {
   const a=db.applications.find(x=>x.id.toUpperCase()===id.toUpperCase());
   if(!a)return empty("Application not found. Please check the ID.");
-  return '<article class="card stack"><div class="section-title" style="margin:0"><h2>Application: '+e(a.id)+'</h2>'+badge(a.status)+'</div><p>'+e(a.animal)+' · Submitted: '+dateLabel(a.date)+'</p><h3>Remarks</h3><p>'+e(a.remarks)+'</p><small>Last updated: '+dateLabel(a.updated)+'</small></article>';
+  return '<article class="card stack"><div class="section-title m-0"><h2>Application: '+e(a.id)+'</h2>'+badge(a.status)+'</div><p>'+e(a.animal)+' · Submitted: '+dateLabel(a.date)+'</p><h3>Remarks</h3><p>'+e(a.remarks)+'</p><small>Last updated: '+dateLabel(a.updated)+'</small></article>';
 }
 function animalList(search="",type="",age="") {
   const list=db.animals.filter(a=>a.status==="Available"&&(!type||a.type===type)&&(!age||a.age===age)&&[a.id,a.name,a.type].join(" ").toLowerCase().includes(search.toLowerCase()));
