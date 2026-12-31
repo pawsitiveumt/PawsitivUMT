@@ -331,3 +331,14 @@ body[data-page="home/guest"] .footer-location::after {width:14px;height:14px;col
   .guest-visual .hero-art a {font-size:.77rem;padding:8px 3px}
   .sleeping-cat {transform:scale(.85)}
 }
+
+.donation-qr {
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 12px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+}
