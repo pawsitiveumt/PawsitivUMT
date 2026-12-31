@@ -47,17 +47,17 @@ dialog a.btn[href*="adoption-application"]:hover{
 .tabs a.active{background:var(--primary);color:var(--cream)}
 .metric{border-color:#B5D8D5;border-left:4px solid var(--accent)}
 
-.btn.secondary.account-name {
+.nav-end .btn.account-name {
     width: 46px;
     height: 46px;
+    min-width: 46px;
     padding: 0;
     border-radius: 50%;
-    display: inline-flex;
+    display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--soft);
-    color: var(--primary);
-    font-weight: 800;
+    background: #E2F2F0;
+    color: #1D5C54;
 }
 
 .btn.menu-toggle{display:none}
