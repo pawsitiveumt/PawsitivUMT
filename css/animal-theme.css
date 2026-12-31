@@ -46,7 +46,20 @@ dialog a.btn[href*="adoption-application"]:hover{
 .page-heading h1{color:var(--primary)}
 .tabs a.active{background:var(--primary);color:var(--cream)}
 .metric{border-color:#B5D8D5;border-left:4px solid var(--accent)}
-.btn.account-name{max-width:200px;overflow:hidden;text-overflow:ellipsis;display:inline-block;white-space:nowrap}
+
+.btn.secondary.account-name {
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--soft);
+    color: var(--primary);
+    font-weight: 800;
+}
+
 .btn.menu-toggle{display:none}
 @media(max-width:1150px){.navbar{flex-wrap:wrap}.navbar>nav{order:3;flex:0 0 100%}.navbar>nav:has(.nav-links:not(.open)){display:none}.nav-links{display:none}.nav-links.open{display:flex;flex-wrap:wrap}.btn.menu-toggle{display:inline-flex}.nav-end{flex-wrap:wrap;margin-left:auto}}
 @media(max-width:420px){.nav-end{margin-left:0;justify-content:flex-start}.btn.account-name{max-width:150px}}
