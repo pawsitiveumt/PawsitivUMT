@@ -93,7 +93,12 @@ function updateNavigation(){
   const end=$(".nav-end");
   if(end){
     const menu='<button class="btn secondary menu-toggle" type="button" data-action="menu" aria-controls="nav-links" aria-expanded="false">☰ Menu</button>';
-    end.innerHTML=(admin()?btn("Admin Dashboard","admin/overview","secondary")+btn(user().name,"home/staff","secondary account-name")+action("Logout","logout","","secondary small"):user()?btn(user().name,"account/profile","secondary account-name")+action("Logout","logout","","secondary small"):btn("Login","account/signin")+btn("Register","account/register","secondary"))+menu;
+    const initials = user()
+    ? user().name.trim().split(/\s+/).slice(0, 2)
+        .map(n => n.charAt(0).toUpperCase()).join("")
+    : "";
+    
+    end.innerHTML=(admin()?btn("Admin Dashboard","admin/overview","secondary")+btn(initials,"home/staff","secondary account-name")+action("Logout","logout","","secondary small"):user()?btn(initials,"account/profile","secondary account-name")+action("Logout","logout","","secondary small"):btn("Login","account/signin")+btn("Register","account/register","secondary"))+menu;
   }
 }
 actions.menu=b=>{const menu=$("#nav-links");if(menu)b.setAttribute("aria-expanded",menu.classList.toggle("open"));};
