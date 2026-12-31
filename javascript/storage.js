@@ -126,7 +126,7 @@ class PawsitiveStorage {
         if(createAdmin)this.requireUser(u,true);
         const em=this.email(f.email);
         if(accounts.some(a=>a.email===em))throw Error("An account with this email already exists.");
-        if(typeof f.password!=="string"||f.password.length<12||f.password.length>128||f.password!==f.confirm)throw Error("Use matching passwords of 12–128 characters.");
+        if(typeof f.password!=="string"||f.password.length<6||f.password.length>128||f.password!==f.confirm)throw Error("Use matching passwords of 6–128 characters.");
         const account={
           name:this.text(f.name,"name",120),
           studentId:this.text(f.studentId,"student/staff ID",80,!createAdmin),
@@ -146,7 +146,7 @@ class PawsitiveStorage {
       case "admin/change-password":{
         this.requireUser(u,true);
         if(typeof f.currentPassword!=="string"||f.currentPassword.length>128||!await this.verify(f.currentPassword,u.passwordHash))throw Error("Current password is incorrect.");
-        if(typeof f.password!=="string"||f.password.length<12||f.password.length>128||f.password!==f.confirm)throw Error("Use matching passwords of 12–128 characters.");
+        if(typeof f.password!=="string"||f.password.length<6||f.password.length>128||f.password!==f.confirm)throw Error("Use matching passwords of 6–128 characters.");
         if(f.currentPassword===f.password)throw Error("Choose a different password.");
         const hash=await this.passwordHash(f.password);
         const latest=this.accounts();
